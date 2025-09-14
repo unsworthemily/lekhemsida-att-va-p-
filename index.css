@@ -1,6 +1,120 @@
-body {
-    font-family: system-ui;
-    background: #f06d06;
-    color: white;
-    text-align: center;
-}
+.head-title[ 
+    display: block;    
+    font-family:'Playfair Display',Georgia,"Times New Roman",serif
+    font-style: normal
+    font-weight: bold
+    text-transform: none
+    text-dekoration: none
+    font-size: 28px
+    padding-bottom: 10px;
+    line-height: 1em;
+    
+    line-height: 
+    letter-spacing: 
+    colour: #874619
+    margin-top:
+    margin-left: 
+]
+
+
+.head-info[
+    font-family:'lato', helvetica, Arial,Lucida, sans-serif
+    font-style: 
+    font-weight:
+    font-size: 14px
+    line-height: 
+    letter-spacing: 
+    color: #121212
+    margin-top:
+    margin-left: 
+]
+
+
+.main-title[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
+
+.main-info[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
+
+.founders-title[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
+
+.fonders-info[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
+
+.contact-title[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
+
+.contact-info[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+.footer-info[
+    font-family: 
+    font-style: 
+    font-weight:
+    font-size: 
+    line-height: 
+    letter-spacing: 
+    color: 
+    margin-top:
+    margin-left: 
+]
+
